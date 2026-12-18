@@ -8,12 +8,12 @@ late to work.
 
 from pathlib import Path
 
-ENTRY_TEXT = """Late? Excused! turns a bad morning into a boss-ready excuse in one tap.
-Stuck in traffic, snoozed through three alarms, or betrayed by your cat? Get a fresh one-liner matched to your tone — sheepish, professional, or shameless.
-• 500+ excuses, never the same twice
-• Copy, send, and walk in calm
-• Save favorites for repeat disasters
-Download Late? Excused! today — be late, but legendary."""
+ENTRY_TEXT = """Running late? Late? Excused! writes your boss-ready excuse before your coffee cools — one tap, zero panic.
+Pick your disaster (gridlocked bus, three snoozed alarms, cat asleep on your blazer) and your tone: sheepish, professional, or shamelessly bold.
+• 500+ one-liners, tuned to how many minutes you're late
+• One-tap copy for text, Slack, or email
+• Excuse history, so your boss never hears a rerun
+Download Late? Excused! today — arrive late, leave legendary."""
 
 
 def main() -> None:
