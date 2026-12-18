@@ -8,11 +8,11 @@ late to work.
 
 from pathlib import Path
 
-ENTRY_TEXT = """Running late? Late? Excused! writes your boss-ready excuse before your coffee cools — one tap, zero panic.
-Pick your disaster (gridlocked bus, three snoozed alarms, cat asleep on your blazer) and your tone: sheepish, professional, or shamelessly bold.
-• 500+ one-liners, tuned to how many minutes you're late
+ENTRY_TEXT = """Late? Excused! turns running late into a boss-ready excuse you can send in 10 seconds — funny, believable, one tap.
+Pick what went wrong (gridlocked bus, three snoozed alarms, cat asleep on your blazer), set minutes late, choose sheepish, professional, or shamelessly bold.
+• 500+ one-liners matched to your delay and tone
 • One-tap copy for text, Slack, or email
-• Excuse history, so your boss never hears a rerun
+• History tracks excuses, so your boss never hears a rerun
 Download Late? Excused! today — arrive late, leave legendary."""
 
 

@@ -12,11 +12,11 @@ Entry for the make.fun bounty [One Line: The Funniest Excuse for Being Late to W
 
 ## The entry text
 
-> Running late? Late? Excused! writes your boss-ready excuse before your coffee cools — one tap, zero panic.
-> Pick your disaster (gridlocked bus, three snoozed alarms, cat asleep on your blazer) and your tone: sheepish, professional, or shamelessly bold.
-> • 500+ one-liners, tuned to how many minutes you're late
+> Late? Excused! turns running late into a boss-ready excuse you can send in 10 seconds — funny, believable, one tap.
+> Pick what went wrong (gridlocked bus, three snoozed alarms, cat asleep on your blazer), set minutes late, choose sheepish, professional, or shamelessly bold.
+> • 500+ one-liners matched to your delay and tone
 > • One-tap copy for text, Slack, or email
-> • Excuse history, so your boss never hears a rerun
+> • History tracks excuses, so your boss never hears a rerun
 > Download Late? Excused! today — arrive late, leave legendary.
 
 ## How to run
@@ -25,4 +25,4 @@ Entry for the make.fun bounty [One Line: The Funniest Excuse for Being Late to W
 python3 main.py
 ```
 
-This writes `entry.txt` (463 characters including the trailing newline) and prints it.
+This writes `entry.txt` (485 characters including the trailing newline) and prints it.
